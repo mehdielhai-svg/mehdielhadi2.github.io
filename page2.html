@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Levels</title>
+  <style>
+    body {
+      background: #111;
+      color: #fff;
+      min-height: 100vh;
+      margin: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+      display: flex;
+      flex-direction: column;
+    }
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 24px 40px 16px 40px;
+    }
+    .header h1 {
+      font-size: 2.2rem;
+      letter-spacing: 3px;
+      font-weight: 800;
+      margin: 0;
+    }
+    .menu-btn {
+      background: none;
+      border: 1px solid #fff;
+      color: #fff;
+      padding: 8px 20px;
+      font-size: 1rem;
+      border-radius: 4px;
+      cursor: pointer;
+      font-weight: 600;
+      transition: background 0.2s, color 0.2s;
+    }
+    .menu-btn:hover {
+      background: #fff;
+      color: #111;
+    }
+    .levels-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0.5rem;
+      width: 95vw;
+      max-width: 1100px;
+      margin: 20px auto 0 auto;
+      flex: 1;
+      align-items: center;
+    }
+    .level-card {
+      background: #181818;
+      border: 1px solid #444;
+      border-radius: 8px;
+      min-height: 130px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      cursor: pointer;
+      position: relative;
+      transition: transform 0.16s, box-shadow 0.17s;
+      box-shadow: 0 2px 12px 0 rgb(50 50 50 / 10%);
+      overflow: hidden;
+    }
+    .level-card:hover {
+      background: #242424;
+      transform: scale(1.04) rotate(-1deg);
+      box-shadow: 0 4px 20px 1px #0008;
+    }
+    .level-num {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: 1px;
+      margin-bottom: 0.5rem;
+    }
+    .level-title {
+      font-size: 1rem;
+      opacity: 0.8;
+      margin-bottom: 0.2rem;
+    }
+    .level-score {
+      font-size: 0.85rem;
+      color: #aaa;
+      opacity: 0.6;
+    }
+    @media (max-width: 900px) {
+      .levels-grid { grid-template-columns: repeat(2, 1fr);}
+    }
+    @media (max-width: 600px) {
+      .levels-grid { grid-template-columns: 1fr;}
+      .header {padding: 20px;}
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <h1>LEVELS</h1>
+  </div>
+
+  <div class="levels-grid">
+    <div class="level-card" onclick="window.location.href='level1.html'">
+      <div class="level-num">1</div>
+      <div class="level-title">LEVEL 1</div>
+      <div class="level-score">BEST: 100%</div>
+      <button class="level1" onclick="window.location.href='page2.html'">n</button>
+    </div>
+    <div class="level-card">
+        <button class="level2.html" onclick="window.location.href='page2.html'">n</button>
+      <div class="level-num">2</div>
+      <div class="level-title">LEVEL 2</div>
+      <div class="level-score">BEST: 90%</div>
+    </div>
+    <div class="level-card">
+      <div class="level-num">3</div>
+      <div class="level-title">LEVEL 3</div>
+      <div class="level-score">BEST: 70%</div>
+      <button class="back-btn" onclick="window.location.href='page2.html'">.</button>
+    </div>
+    <div class="level-card">
+      <div class="level-num">4</div>
+      <div class="level-title">LEVEL 4</div>
+      <div class="level-score">BEST: 100%</div>
+      <button class="back-btn" onclick="window.location.href='page2.html'">.</button>
+    </div>
+    <div class="level-card">
+      <div class="level-num">5</div>
+      <div class="level-title">LEVEL 5</div>
+      <div class="level-score">BEST: 100%</div>
+      <button class="back-btn" onclick="window.location.href='page2.html'">x</button>
+    </div>
+    <div class="level-card">
+      <div class="level-num">6</div>
+      <div class="level-title">LEVEL 6</div>
+      <div class="level-score">BEST: 100%</div>
+      <button class="back-btn" onclick="window.location.href='page2.html'">x</button>
+    </div>
+    <div class="level-card">
+      <div class="level-num">7</div>
+      <div class="level-title">LEVEL 7</div>
+      <div class="level-score">BEST: 100%</div>
+      <button class="back-btn" onclick="window.location.href='page2.html'">ux</button>
+    </div>
+    <div class="level-card">
+      <div class="level-num">8</div>
+      <div class="level-title">LEVEL 8</div>
+      <div class="level-score">BEST: 100%</div>
+      <button class="back-btn" onclick="window.location.href='page2.html'">x</button>
+    </div>
+  </div>
+</body>
+</html>
